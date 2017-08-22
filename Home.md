@@ -185,6 +185,7 @@ Git trabaja con un repositorio **local** que está en tu equipo, donde vas a ir 
   ```
 
   > _Nota 1_: Hay formas de evitar poner el usuario y la contraseña cada vez que corramos el comando `push`. Esa forma queda fuera del alcance de este apunte. Pero el que quiera configurarlo puede leerlo desde [este link](https://help.github.com/articles/connecting-to-github-with-ssh/).
+  >
   > _Nota 2_: Hay veces que este comando puede fallar, eso se debe a que algún compañero subió cambios antes que vos, por lo que antes de re-ejecutar este comando tenés que ejecutar el comando que sigue en el próximo item.
 
 * ¿Y si quiero bajarme cambios que hayan hecho mis compañeros? Fácil, sólo tenes que correr el comando `git pull`
