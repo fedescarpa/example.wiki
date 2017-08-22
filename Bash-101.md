@@ -29,7 +29,7 @@ Ahora sí, veamos los comandos más usados de `bash`:
   ```
   > _Nota_: el parámetro `-v` se puede omitir, pero si lo sacamos no veremos el mensaje que el directorio fue creado. Si no creés que fue creado, podés hacer un `ls -la` y corroborarlo.
 
-* `cd «nombre»`: Crea una carpeta llamada «nombre» en el directorio en el que estas parado.
+* `cd «nombre»`: Entra al directorio llamado «nombre».
 
   ```bash
   federico@DESKTOP-538S3NF:~$ cd trabajo-practico
