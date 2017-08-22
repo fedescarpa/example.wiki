@@ -46,7 +46,7 @@ Es un software de control de versiones diseñado por Linus Torvalds.
 1. Confirmas el commit para agregarlo al repositorio.
 1. Subis los commits de tu repositorio local al repositorio remoto.
 
-![repository-states](https://user-images.githubusercontent.com/1039278/29548039-36c6959c-86d4-11e7-805c-3b4edad838ea.png)
+![repos-state](https://user-images.githubusercontent.com/1039278/29568720-9f406c62-8727-11e7-98fe-e1777ae49d56.png)
 
 ### Despacio cerebrito, vas muy rápido 
 
